@@ -1,0 +1,26 @@
+import { Injectable } from '@angular/core';
+import { HttpClient } from '@angular/common/http';
+import { Observable } from 'rxjs';
+
+// Interface padronizando os campos que chegam do banco de dados
+export interface Palestra {
+  id: number;
+  titulo: string;
+  descricao: string;
+  nomePalestrante: string;
+  localEvento: string;
+  dataEvento: string;
+}
+
+@Injectable({
+  providedIn: 'root'
+})
+export class PalestraApi {
+  private apiUrl = "http://localhost:3000/api/palestras";
+
+  constructor(private http: HttpClient) {}
+
+  listarPalestra(): Observable<Palestra[]> {
+    return this.http.get<Palestra[]>(this.apiUrl);
+  }
+}

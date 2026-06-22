@@ -1,0 +1,27 @@
+h1, h3 { margin: 20px; text-align: center; }
+
+#gradeEventos {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  margin: 40px;
+}
+
+/* O estilo do card que faltava */
+.card {
+  width: 80%;
+  border: 2px solid #6bd66b;
+  border-radius: 8px;
+  background-color: #f0fff0; /* Fundo levemente esverdeado */
+}
+
+.card-body button {
+  margin: 10px auto;
+  border: none;
+  padding: 8px;
+  width: 100%;
+  color: #fff;
+  font-weight: 600;
+  border-radius: 6px;
+  background-color: rgb(107, 214, 107);
+}
